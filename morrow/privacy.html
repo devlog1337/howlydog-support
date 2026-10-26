@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Morrow 저축 앱 개인정보 처리 안내">
-<title>Morrow: 저축 개인정보 처리 안내</title>
+<meta name="description" content="머로우 저축 앱 개인정보 처리 안내">
+<title>머로우 개인정보 처리 안내</title>
 <style>
 :root{color-scheme:light;--ink:#272216;--muted:#756d5b;--gold:#9b741e;--line:#e8dfc8;--paper:#fffdf7;--bg:#f7f5ed}
 *{box-sizing:border-box}
@@ -16,18 +16,21 @@ p{margin:8px 0}.muted{font-size:14px;color:var(--muted)}a{color:#77540b}
 </style>
 </head>
 <body><main>
-<p><a href="./">← Morrow 고객지원</a></p>
-<h1>Morrow: 저축 개인정보 처리 안내</h1>
-<p class="muted">시행일: 2026년 10월 16일</p>
-<div class="box">Morrow는 저축 목표 계산을 위해 사용자가 입력한 정보를 앱 안에 보관합니다. 현재 앱은 이 정보를 개발자 서버로 전송하거나 제3자와 공유하지 않습니다.</div>
-<h2>1. 앱에 저장되는 정보</h2>
-<p>사용자가 입력한 목표 금액, 현재 모은 금액, 목표 날짜, 저축액 표시 단위와 직접 입력한 금액을 앱의 로컬 저장소(UserDefaults)에 저장합니다. 이 정보는 화면 표시와 저축 필요액 계산에만 사용됩니다.</p>
-<h2>2. 정보의 전송과 제3자 제공</h2>
-<p>현재 Morrow 앱에는 계정 가입, 은행 연결, 광고·분석 SDK 또는 앱 자체의 서버 통신 기능이 없습니다. 위 저축 정보는 개발자에게 전송되지 않으며 제3자 서비스에 제공되지 않습니다.</p>
-<h2>3. 보관 기간과 삭제</h2>
-<p>정보는 앱의 로컬 저장소에 남아 있습니다. 앱을 삭제하면 앱 컨테이너에 저장된 정보도 기기에서 제거됩니다. 다만 기기 백업 설정에 따라 운영체제 백업에 앱 데이터가 포함될 수 있으며, 백업을 복원하면 데이터가 다시 나타날 수 있습니다. Morrow는 기기 간 동기화 기능을 제공하지 않습니다.</p>
-<h2>4. 이용자의 문의</h2>
-<p>개인정보 처리와 앱 사용에 관한 문의는 <a href="mailto:devlog1337@gmail.com">devlog1337@gmail.com</a>으로 연락해 주세요. 문의에는 계좌번호 등 민감한 금융 정보를 포함하지 마세요.</p>
+<p><a href="./">← 머로우 고객지원</a></p>
+<h1>머로우 개인정보 처리 안내</h1>
+<p class="muted">시행일: 2026년 10월 26일</p>
+<div class="box">머로우는 저축 목표 정보를 개발자 서버로 보내지 않습니다. 다만 광고 표시와 광고 동의 처리를 위해 Google Mobile Ads 및 Google User Messaging Platform SDK를 사용하며, 이 SDK는 아래와 같은 광고 관련 정보를 Google 서비스로 처리할 수 있습니다.</div>
+<h2>1. 앱에서 기기에 저장하는 정보</h2>
+<p>목표 이름과 금액, 현재 모은 금액, 목표 날짜, 저축 기준과 직접 입력한 금액, 빠른 추가 금액, 알림 설정은 iPhone의 앱 저장소에 보관합니다. 위젯 표시를 위해 일부 목표 정보는 같은 기기의 앱과 위젯이 공유하는 저장 공간에서 사용됩니다. 이 정보는 개발자 서버로 전송되지 않으며 머로우는 계정 가입, 은행 연결 또는 기기 간 동기화를 제공하지 않습니다.</p>
+<p>사용자가 알림을 켜면 알림 일정과 문구가 iOS 기기 안에서 예약됩니다. 알림을 끄면 이후 알림이 예약되지 않습니다.</p>
+<h2>2. Google 광고 및 동의 SDK</h2>
+<p>Google Mobile Ads SDK의 공개 데이터 고지와 앱에 포함된 SDK 개인정보 매니페스트에 따르면, 광고 제공·측정, 분석 및 서비스 개선을 위해 IP 주소(대략적인 위치 추정에 사용될 수 있음), 기기 식별자, 광고 정보와 상호작용, 앱 성능 정보, 진단 및 충돌 정보를 수집·처리할 수 있습니다. 수집되는 정보와 사용 목적은 광고 요청, 지역별 동의 요건, iOS 개인정보 설정에 따라 달라질 수 있습니다. 일부 광고 관련 정보는 Google 또는 광고 파트너가 처리할 수 있습니다. 목표 금액·저축액·목표 날짜는 광고 SDK에 전달하도록 구현되어 있지 않습니다.</p>
+<p>Google User Messaging Platform은 지역에 따라 광고 개인정보 동의 화면과 개인정보 옵션을 제공합니다. 앱에서 해당 옵션이 표시되는 경우 광고 동의 선택을 검토하거나 변경할 수 있습니다. 광고 SDK 데이터 처리와 보관 기간은 Google 정책의 적용을 받습니다.</p>
+<p>Google의 안내: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK 데이터 고지</a>, <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>.</p>
+<h2>3. 보관 및 삭제</h2>
+<p>저축 목표와 알림 설정은 앱을 사용하는 동안 기기에 보관됩니다. 앱을 삭제하면 앱 저장 공간의 데이터도 제거됩니다. 기기 백업을 복원하면 운영체제 설정에 따라 앱 데이터가 복원될 수 있습니다. Google 광고 SDK가 처리하는 정보의 보관 기간과 삭제는 Google 정책에 따릅니다.</p>
+<h2>4. 문의</h2>
+<p>개인정보 처리와 앱 사용에 관한 문의는 <a href="mailto:devlog1337@gmail.com">devlog1337@gmail.com</a>으로 연락해 주세요. 문의에 계좌번호 등 민감한 금융 정보를 포함하지 마세요.</p>
 <h2>5. 안내 변경</h2>
-<p>앱 기능이나 정보 처리 방식이 변경되면 이 페이지의 내용을 갱신하고 시행일을 표시합니다.</p>
+<p>앱 기능이나 정보 처리 방식이 변경되면 이 페이지의 시행일과 내용을 갱신합니다.</p>
 </main></body></html>
